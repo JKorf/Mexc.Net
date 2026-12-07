@@ -24,7 +24,7 @@ namespace Mexc.Net.Clients.SpotApi
                 return WebSocketResult.Fail<UpdateSubscription>(_exchangeName, validationError);
 
             var symbols = request.Symbols?.Length > 0 ? request.Symbols.Select(x => x.GetSymbol(FormatSymbol)).ToArray() : [request.Symbol!.GetSymbol(FormatSymbol)];
-            var result = await _api.SubscribeToTradeUpdatesAsync(symbols, 10, update => handler(update.ToType<SharedTrade[]>(update.Data.Select(x =>
+            var result = await _api.SubscribeToTradeUpdatesAsync(symbols, 50, update => handler(update.ToType<SharedTrade[]>(update.Data.Select(x =>
             new SharedTrade(
                 ExchangeSymbolCache.ParseSymbol(_topicId, _api.EnvironmentName, null, update.Symbol), 
                 update.Symbol!, 

@@ -52,7 +52,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// </para>
         /// </summary>
         /// <param name="symbol">The symbol, for example `BTCUSDT`</param>
-        /// <param name="updateInterval">Interval for updates, either 10 or 100 ms</param>
+        /// <param name="updateInterval">Interval for updates, either 50 or 100 ms</param>
         /// <param name="handler">Data handler</param>
         /// <param name="ct">Cancellation token</param>
         /// <returns></returns>
@@ -68,7 +68,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// </para>
         /// </summary>
         /// <param name="symbols">The symbols to subscribe, for example `BTCUSDT`</param>
-        /// <param name="updateInterval">Interval for updates, either 10 or 100 ms</param>
+        /// <param name="updateInterval">Interval for updates, either 50 or 100 ms</param>
         /// <param name="handler">Data handler</param>
         /// <param name="ct">Cancellation token</param>
         /// <returns></returns>
@@ -131,7 +131,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// </para>
         /// </summary>
         /// <param name="symbol">The symbol, for example `BTCUSDT`</param>
-        /// <param name="updateInterval">Interval for updates, either 10 or 100 ms</param>
+        /// <param name="updateInterval">Interval for updates, either 50 or 100 ms</param>
         /// <param name="handler">Data handler</param>
         /// <param name="ct">Cancellation token</param>
         /// <returns></returns>
@@ -147,7 +147,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// </para>
         /// </summary>
         /// <param name="symbols">The symbols, for example `BTCUSDT`</param>
-        /// <param name="updateInterval">Interval for updates, either 10 or 100 ms</param>
+        /// <param name="updateInterval">Interval for updates, either 50 or 100 ms</param>
         /// <param name="handler">Data handler</param>
         /// <param name="ct">Cancellation token</param>
         /// <returns></returns>
