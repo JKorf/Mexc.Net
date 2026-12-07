@@ -25,7 +25,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Get contract
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/futures/market-endpoints/get-contract-info" /><br />
+        /// <a href="https://mexcdevelop.github.io/apidocs/contract_v1_en/#get-the-contract-information">Legacy Futures API reference</a><br />
         /// Endpoint:<br />
         /// GET /api/v1/contract/detail
         /// </para>
@@ -38,7 +38,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Get contracts
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/futures/market-endpoints/get-contract-info" /><br />
+        /// <a href="https://mexcdevelop.github.io/apidocs/contract_v1_en/#get-the-contract-information">Legacy Futures API reference</a><br />
         /// Endpoint:<br />
         /// GET /api/v1/contract/detail
         /// </para>
@@ -115,7 +115,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Get funding rates for all symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/futures/market-endpoints/get-funding-rate" /><br />
+        /// <a href="https://www.mexc.com/api-docs/futures/market-endpoints/get-funding-rate">Related reference for a single symbol</a><br />
         /// Endpoint:<br />
         /// GET /api/v1/contract/funding_rate
         /// </para>
@@ -214,7 +214,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Get risk fund balances
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/futures/market-endpoints/get-insurance-fund-balance" /><br />
+        /// <a href="https://mexcdevelop.github.io/apidocs/contract_v1_en/#get-all-contract-risk-fund-balance">Legacy Futures API reference</a><br />
         /// Endpoint:<br />
         /// GET /api/v1/contract/risk_reverse
         /// </para>

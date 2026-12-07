@@ -15,7 +15,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Docs:<br />
         /// <a href="https://www.mexc.com/api-docs/futures/account-and-trading-endpoints/get-single-currency-asset-information" /><br />
         /// Endpoint:<br />
-        /// GET /api/v1/private/account/assets/{asset}
+        /// GET /api/v1/private/account/asset/{asset}
         /// </para>
         /// </summary>
         /// <param name="asset">["<c>asset</c>"] Asset name</param>
@@ -71,7 +71,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Get current trading fees
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/futures/account-and-trading-endpoints/get-fee-details" /><br />
+        /// <a href="https://mexcdevelop.github.io/apidocs/contract_v1_en/#gets-the-user-39-s-current-trading-fee-rate">Legacy Futures API reference</a><br />
         /// Endpoint:<br />
         /// GET /api/v1/private/account/tiered_fee_rate
         /// </para>
@@ -204,7 +204,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Get zero fee trading pairs
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/futures/account-and-trading-endpoints" /><br />
+        /// <a href="https://www.mexc.com/api-docs/futures/update-log#2026-05-22">MEXC changelog entry for zero-fee trading pairs</a><br />
         /// Endpoint:<br />
         /// GET /api/v1/private/account/contract/zero_fee_rate<br />
         /// </para>

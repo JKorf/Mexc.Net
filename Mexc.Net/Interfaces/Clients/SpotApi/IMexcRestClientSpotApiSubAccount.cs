@@ -83,7 +83,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// Create a new virtual sub account
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/spot-v3/subaccount-endpoints/create-a-sub-account-for-master-account" /><br />
+        /// <a href="https://www.mexc.com/api-docs/spot-v3/subaccount-endpoints/create-a-sub-accountfor-master-account" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/sub-account/virtualSubAccount
         /// </para>

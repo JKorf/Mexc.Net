@@ -32,7 +32,8 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         ISubscribeBalancesSocket,
         ISubscribeFuturesOrdersSocket,
         ISubscribePositionsSocket,
-        ISubscribeUserTradesSocket
+        ISubscribeUserTradesSocket,
+        ISubscribeIncrementalOrderBookSocket
     {
     }
 }

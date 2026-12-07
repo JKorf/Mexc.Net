@@ -26,7 +26,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to ticker updates for all symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/public-channels" /><br />
+        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/tickers" /><br />
         /// Endpoint:<br />
         /// tickers
         /// </para>
@@ -39,7 +39,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to ticker updates for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/public-channels" /><br />
+        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/get-a-single-ticker" /><br />
         /// Endpoint:<br />
         /// ticker
         /// </para>
@@ -53,7 +53,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to trade updates for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/public-channels" /><br />
+        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/deal" /><br />
         /// Endpoint:<br />
         /// deal
         /// </para>
@@ -67,7 +67,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to kline updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/public-channels" /><br />
+        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/k-line-data" /><br />
         /// Endpoint:<br />
         /// kline
         /// </para>
@@ -82,7 +82,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to incremental order book updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/public-channels" /><br />
+        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/order-book-depth" /><br />
         /// Endpoint:<br />
         /// depth
         /// </para>
@@ -96,7 +96,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to full book updates for the first rows of the order book
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/public-channels" /><br />
+        /// <a href="https://mexcdevelop.github.io/apidocs/contract_v1_en/#depth">Legacy Futures channel reference</a><br />
         /// Endpoint:<br />
         /// depth.full
         /// </para>
@@ -111,7 +111,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to funding rate updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/public-channels" /><br />
+        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/funding-rate" /><br />
         /// Endpoint:<br />
         /// funding.rate
         /// </para>
@@ -125,7 +125,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to index price updates for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/public-channels" /><br />
+        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/index-price" /><br />
         /// Endpoint:<br />
         /// index.price
         /// </para>
@@ -139,7 +139,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to mark price updates for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/public-channels" /><br />
+        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/fair-price" /><br />
         /// Endpoint:<br />
         /// fair.price
         /// </para>
@@ -153,7 +153,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to contract/symbol updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/public-channels" /><br />
+        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/contract-data" /><br />
         /// Endpoint:<br />
         /// contract
         /// </para>
@@ -166,7 +166,7 @@ namespace Mexc.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to user data updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/private-channels" /><br />
+        /// <a href="https://www.mexc.com/api-docs/futures/websocket-api/subscription-filtering" /><br />
         /// Endpoint:<br />
         /// personal.filter
         /// </para>

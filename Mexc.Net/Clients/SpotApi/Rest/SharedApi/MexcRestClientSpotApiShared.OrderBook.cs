@@ -25,7 +25,7 @@ namespace Mexc.Net.Clients.SpotApi
 
             var result = await _api.ExchangeData.GetOrderBookAsync(
                 request.Symbol!.GetSymbol(FormatSymbol),
-                limit: request.Limit,
+                limit: request.Limit ?? 5000,
                 ct: ct).ConfigureAwait(false);
             if (!result.Success)
                 return HttpResult.Fail<SharedOrderBook>(result);

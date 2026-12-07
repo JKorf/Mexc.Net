@@ -1,5 +1,6 @@
 ﻿using CryptoExchange.Net.Clients;
 using CryptoExchange.Net.Interfaces.Clients;
+using CryptoExchange.Net.OrderBook.V2.Interfaces;
 using CryptoExchange.Net.SharedApis;
 using Mexc.Net;
 using Mexc.Net.Clients;
@@ -70,6 +71,7 @@ namespace Microsoft.Extensions.DependencyInjection
             }).SetHandlerLifetime(Timeout.InfiniteTimeSpan);
             services.Add(new ServiceDescriptor(typeof(IMexcSocketClient), x => { return new MexcSocketClient(x.GetRequiredService<IOptions<MexcSocketOptions>>(), x.GetRequiredService<ILoggerFactory>()); }, socketClientLifeTime ?? ServiceLifetime.Singleton));
 
+            services.AddTransient<IClientOrderBookFactory, MexcClientOrderBookFactory>();
             services.AddTransient<IMexcOrderBookFactory, MexcOrderBookFactory>();
             services.AddTransient<IMexcTrackerFactory, MexcTrackerFactory>();
             services.AddTransient<ITrackerFactory, MexcTrackerFactory>();

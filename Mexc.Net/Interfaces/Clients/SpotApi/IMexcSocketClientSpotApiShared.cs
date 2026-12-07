@@ -32,7 +32,8 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         ISubscribeOrderBookSocket,
         ISubscribeBalancesSocket,
         ISubscribeSpotOrdersSocket,
-        ISubscribeUserTradesSocket
+        ISubscribeUserTradesSocket,
+        ISubscribeIncrementalOrderBookSocket
     {
     }
 }

@@ -96,7 +96,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// Get a list of aggregated trades
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/spot-v3/market-data-endpoints/compressed-aggregate-trades-list" /><br />
+        /// <a href="https://www.mexc.com/api-docs/spot-v3/market-data-endpoints/compressedaggregate-trades-list" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/aggTrades
         /// </para>
@@ -113,7 +113,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// Get kline/candlestick data
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/spot-v3/market-data-endpoints/kline-candlestick-data" /><br />
+        /// <a href="https://www.mexc.com/api-docs/spot-v3/market-data-endpoints/klinecandlestick-data" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/klines
         /// </para>
@@ -145,7 +145,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// Get 24h price statistics
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/spot-v3/market-data-endpoints/24hr-ticker-price-change-statistics" /><br />
+        /// <a href="https://www.mexc.com/api-docs/spot-v3/market-data-endpoints/api-24hr-ticker-price-change-statistics" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/ticker/24hr
         /// </para>
@@ -159,7 +159,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// Get 24h price statistics
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/spot-v3/market-data-endpoints/24hr-ticker-price-change-statistics" /><br />
+        /// <a href="https://www.mexc.com/api-docs/spot-v3/market-data-endpoints/api-24hr-ticker-price-change-statistics" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/ticker/24hr
         /// </para>

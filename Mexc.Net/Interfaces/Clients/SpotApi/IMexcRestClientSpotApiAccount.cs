@@ -64,7 +64,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// Withdraw funds
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/spot-v3/wallet-endpoints/withdraw-new" /><br />
+        /// <a href="https://www.mexc.com/api-docs/spot-v3/wallet-endpoints/withdrawnew" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/capital/withdraw
         /// </para>
@@ -99,7 +99,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// Get deposit history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/spot-v3/wallet-endpoints/deposit-history-supporting-network" /><br />
+        /// <a href="https://www.mexc.com/api-docs/spot-v3/wallet-endpoints/deposit-historysupporting-network" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/capital/deposit/hisrec
         /// </para>
@@ -358,7 +358,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// Starts a user stream by requesting a listen key. This listen key can be used in a subsequent request to user subscribe methods in the socket client. The stream will close after 60 minutes unless <see cref="KeepAliveUserStreamAsync">KeepAliveUserStreamAsync</see> is called.
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-user-data-streams/listen-key" /><br />
+        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-user-data-streams/listen-key#generate-listen-key" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/userDataStream
         /// </para>
@@ -371,7 +371,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// Sends a keep alive for the current user stream listen key to keep the stream from closing. Stream auto closes after 60 minutes if no keep alive is send. 30 minute interval for keep alive is recommended.
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-user-data-streams/listen-key" /><br />
+        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-user-data-streams/listen-key#extend-listen-key-validity" /><br />
         /// Endpoint:<br />
         /// PUT /api/v3/userDataStream
         /// </para>
@@ -385,7 +385,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// Stops the current user stream
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-user-data-streams/listen-key" /><br />
+        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-user-data-streams/listen-key#close-listen-key" /><br />
         /// Endpoint:<br />
         /// DELETE /api/v3/userDataStream
         /// </para>

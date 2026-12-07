@@ -38,7 +38,8 @@ namespace Mexc.Net.Clients.SpotApi
                 SubscribeBalanceOptions,
                 SubscribeSpotOrderOptions,
                 SubscribeUserTradeOptions,
-                SubscribeAllTickersOptions
+                SubscribeAllTickersOptions,
+                SubscribeIncrementalOrderBookOptions
                 );
         }
 

@@ -38,7 +38,8 @@ namespace Mexc.Net.Clients.FuturesApi
                 SubscribeBalanceOptions,
                 SubscribePositionOptions,
                 SubscribeFuturesOrderOptions,
-                SubscribeUserTradeOptions
+                SubscribeUserTradeOptions,
+                SubscribeIncrementalOrderBookOptions
                 );
         }
 

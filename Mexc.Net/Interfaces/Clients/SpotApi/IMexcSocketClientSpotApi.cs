@@ -78,7 +78,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// Subscribe to kline/candlestick updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-market-streams/kline-streams" /><br />
+        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-market-streams/k-line-streams" /><br />
         /// Endpoint:<br />
         /// spot@public.kline.v3.api.pb@{symbol}@{interval}
         /// </para>
@@ -94,7 +94,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// Subscribe to kline/candlestick updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-market-streams/kline-streams" /><br />
+        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-market-streams/k-line-streams" /><br />
         /// Endpoint:<br />
         /// spot@public.kline.v3.api.pb@{symbol}@{interval}
         /// </para>
@@ -110,7 +110,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// Subscribe to orderbook change updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-market-streams/diff-depth-stream" /><br />
+        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-market-streams/diffdepth-stream" /><br />
         /// Endpoint:<br />
         /// spot@public.aggre.depth.v3.api.pb@{interval}ms@{symbol}
         /// </para>
@@ -125,7 +125,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// Subscribe to orderbook change updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-market-streams/diff-depth-stream" /><br />
+        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-market-streams/diffdepth-stream" /><br />
         /// Endpoint:<br />
         /// spot@public.aggre.depth.v3.api.pb@{interval}ms@{symbol}
         /// </para>
@@ -141,7 +141,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// Subscribe to orderbook change updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-market-streams/diff-depth-stream" /><br />
+        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-market-streams/diffdepth-stream" /><br />
         /// Endpoint:<br />
         /// spot@public.aggre.depth.v3.api.pb@{interval}ms@{symbol}
         /// </para>
@@ -189,7 +189,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// Subscribe to book ticker (best bid/ask) updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-market-streams/individual-symbol-book-ticker-streams" /><br />
+        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-market-streams/individual-symbol-book-ticker-streamsbatch-aggregation" /><br />
         /// Endpoint:<br />
         /// spot@public.bookTicker.batch.v3.api.pb@{symbol}
         /// </para>
@@ -204,7 +204,7 @@ namespace Mexc.Net.Interfaces.Clients.SpotApi
         /// Subscribe to book ticker (best bid/ask) updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-market-streams/individual-symbol-book-ticker-streams" /><br />
+        /// <a href="https://www.mexc.com/api-docs/spot-v3/websocket-market-streams/individual-symbol-book-ticker-streamsbatch-aggregation" /><br />
         /// Endpoint:<br />
         /// spot@public.bookTicker.batch.v3.api.pb@{symbol}
         /// </para>
