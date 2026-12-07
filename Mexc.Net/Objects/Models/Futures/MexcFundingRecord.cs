@@ -74,6 +74,11 @@ namespace Mexc.Net.Objects.Models.Futures
         /// </summary>
         [JsonPropertyName("settleTime")]
         public DateTime SettleTime { get; set; }
+        /// <summary>
+        /// ["<c>fundingType</c>"] Funding type, 1: special dividend
+        /// </summary>
+        [JsonPropertyName("fundingType")]
+        public int FundingType { get; set; }
     }
 
 
