@@ -23,7 +23,7 @@ namespace Mexc.Net.Clients.FuturesApi
     /// <inheritdoc />
     internal partial class MexcSocketClientFuturesApi : SocketApiClient<MexcEnvironment, MexcFuturesAuthenticationProvider, MexcCredentials>, IMexcSocketClientFuturesApi
     {
-        private readonly MexcSocketClientFuturesSharedApi _sharedApi;
+        private readonly Lazy<MexcSocketClientFuturesSharedApi> _sharedApi;
 
         private readonly string _address;
 
@@ -34,7 +34,7 @@ namespace Mexc.Net.Clients.FuturesApi
         {
             AddSystemSubscription(new MexcErrorSubscription(_logger));
 
-            _sharedApi = new MexcSocketClientFuturesSharedApi(this);
+            _sharedApi = new(() => new MexcSocketClientFuturesSharedApi(this));
 
             MaxIndividualSubscriptionsPerConnection = 30;
 
@@ -85,8 +85,8 @@ namespace Mexc.Net.Clients.FuturesApi
         public override string FormatSymbol(string baseAsset, string quoteAsset, TradingMode tradingMode, DateTime? deliverTime = null)
             => MexcExchange.FormatSymbol(baseAsset, quoteAsset, tradingMode, deliverTime);
 
-        public IMexcSocketClientFuturesApiShared SharedClient => _sharedApi;
-        public IMexcSocketClientFuturesSharedApi SharedApi => _sharedApi;
+        public IMexcSocketClientFuturesApiShared SharedClient => _sharedApi.Value;
+        public IMexcSocketClientFuturesSharedApi SharedApi => _sharedApi.Value;
 
         /// <inheritdoc />
         public async Task<WebSocketResult<UpdateSubscription>> SubscribeToTickersUpdatesAsync(Action<DataEvent<MexcFuturesTickerUpdate[]>> handler, CancellationToken ct = default)

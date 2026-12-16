@@ -30,7 +30,7 @@ namespace Mexc.Net.Clients.SpotApi
     /// <inheritdoc />
     internal partial class MexcSocketClientSpotApi : SocketApiClient<MexcEnvironment, MexcAuthenticationProvider, MexcCredentials>, IMexcSocketClientSpotApi
     {
-        private readonly MexcSocketClientSpotSharedApi _sharedApi;
+        private readonly Lazy<MexcSocketClientSpotSharedApi> _sharedApi;
 
         private readonly ILoggerFactory? _loggerFactory;
         private MexcRestClient? _tokenClient;
@@ -68,7 +68,7 @@ namespace Mexc.Net.Clients.SpotApi
         {
             _loggerFactory = loggerFactory;
 
-            _sharedApi = new MexcSocketClientSpotSharedApi(this);
+            _sharedApi = new(() => new MexcSocketClientSpotSharedApi(this));
 
             AddSystemSubscription(new MexcErrorSubscription(_logger));
             RateLimiter = MexcExchange.RateLimiter.SpotSocket;
@@ -120,8 +120,8 @@ namespace Mexc.Net.Clients.SpotApi
         public override string FormatSymbol(string baseAsset, string quoteAsset, TradingMode tradingMode, DateTime? deliverTime = null)
             => MexcExchange.FormatSymbol(baseAsset, quoteAsset, tradingMode, deliverTime);
 
-        public IMexcSocketClientSpotApiShared SharedClient => _sharedApi;
-        public IMexcSocketClientSpotSharedApi SharedApi => _sharedApi;
+        public IMexcSocketClientSpotApiShared SharedClient => _sharedApi.Value;
+        public IMexcSocketClientSpotSharedApi SharedApi => _sharedApi.Value;
 
         /// <inheritdoc />
         public async Task<WebSocketResult<UpdateSubscription>> SubscribeToTradeUpdatesAsync(string symbol, Action<DataEvent<MexcStreamTrade[]>> handler, CancellationToken ct = default)

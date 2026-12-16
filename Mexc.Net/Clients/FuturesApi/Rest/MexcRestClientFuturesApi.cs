@@ -15,7 +15,7 @@ namespace Mexc.Net.Clients.FuturesApi
     /// <inheritdoc />
     internal partial class MexcRestClientFuturesApi : RestApiClient<MexcEnvironment, MexcFuturesAuthenticationProvider, MexcCredentials>, IMexcRestClientFuturesApi
     {
-        private readonly MexcRestClientFuturesSharedApi _sharedApi;
+        private readonly Lazy<MexcRestClientFuturesSharedApi> _sharedApi;
 
         protected override ErrorMapping ErrorMapping => MexcErrors.FuturesErrors;
         /// <inheritdoc />
@@ -26,9 +26,9 @@ namespace Mexc.Net.Clients.FuturesApi
         public IMexcRestClientFuturesApiTrading Trading { get; }
 
         /// <inheritdoc />
-        public IMexcRestClientFuturesApiShared SharedClient => _sharedApi;
+        public IMexcRestClientFuturesApiShared SharedClient => _sharedApi.Value;
         /// <inheritdoc />
-        public IMexcRestClientFuturesSharedApi SharedApi => _sharedApi;
+        public IMexcRestClientFuturesSharedApi SharedApi => _sharedApi.Value;
 
         public new MexcRestOptions ClientOptions => (MexcRestOptions)base.ClientOptions;
 
@@ -42,7 +42,7 @@ namespace Mexc.Net.Clients.FuturesApi
             ExchangeData = new MexcRestClientFuturesApiExchangeData(this);
             Trading = new MexcRestClientFuturesApiTrading(this);
 
-            _sharedApi = new MexcRestClientFuturesSharedApi(this);
+            _sharedApi = new(() => new MexcRestClientFuturesSharedApi(this));
 
             RequestBodyEmptyContent = "";
 
