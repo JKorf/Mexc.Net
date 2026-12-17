@@ -417,6 +417,61 @@ namespace Mexc.Net.Objects.Models.Futures
         /// </summary>
         [JsonPropertyName("riskLimitRate")]
         public decimal? RiskLimitRate { get; set; }
+        /// <summary>
+        /// ["<c>ak</c>"] Ak
+        /// </summary>
+        [JsonPropertyName("ak")]
+        public bool? Ak { get; set; }
+        /// <summary>
+        /// ["<c>tieredDealAmount</c>"] Tiered deal amount
+        /// </summary>
+        [JsonPropertyName("tieredDealAmount")]
+        public decimal? TieredDealAmount { get; set; }
+        /// <summary>
+        /// ["<c>tieredEffectiveDay</c>"] Tiered effective day
+        /// </summary>
+        [JsonPropertyName("tieredEffectiveDay")]
+        public decimal? TieredEffectiveDay { get; set; }
+        /// <summary>
+        /// ["<c>tieredAppointContract</c>"] Tiered appoint contract
+        /// </summary>
+        [JsonPropertyName("tieredAppointContract")]
+        public bool? TieredAppointContract { get; set; }
+        /// <summary>
+        /// ["<c>tieredExcludeContractId</c>"] Tiered exclude contract ID
+        /// </summary>
+        [JsonPropertyName("tieredExcludeContractId")]
+        public bool? TieredExcludeContractId { get; set; }
+        /// <summary>
+        /// ["<c>tieredContractIds</c>"] Tiered contract IDs
+        /// </summary>
+        [JsonPropertyName("tieredContractIds")]
+        public long[]? TieredContractIds { get; set; }
+        /// <summary>
+        /// ["<c>tieredExcludeZeroFee</c>"] Tiered exclude zero fee
+        /// </summary>
+        [JsonPropertyName("tieredExcludeZeroFee")]
+        public bool? TieredExcludeZeroFee { get; set; }
+        /// <summary>
+        /// ["<c>statisticType</c>"] Statistics type
+        /// </summary>
+        [JsonPropertyName("statisticType")]
+        public string? StatisticType { get; set; }
+        /// <summary>
+        /// ["<c>dealAmountStatisticRange</c>"] Deal amount statistic range
+        /// </summary>
+        [JsonPropertyName("dealAmountStatisticRange")]
+        public string? DealAmountStatisticRange { get; set; }
+        /// <summary>
+        /// ["<c>fixedStartTime</c>"] Fixed start time
+        /// </summary>
+        [JsonPropertyName("fixedStartTime")]
+        public DateTime? FixedStartTime { get; set; }
+        /// <summary>
+        /// ["<c>fixedEndTime</c>"] Fixed end time
+        /// </summary>
+        [JsonPropertyName("fixedEndTime")]
+        public DateTime? FixedEndTime { get; set; }
     }
 
     /// <summary>
